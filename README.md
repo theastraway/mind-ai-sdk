@@ -80,7 +80,7 @@ Each API key belongs to one MIND account. In a multi-user app, create the tools 
 
 ## Links
 
-- MIND developer docs and API keys: [m-i-n-d.ai/developer](https://m-i-n-d.ai/developer)
+- MIND developer docs and API keys: [docs.m-i-n-d.ai](https://docs.m-i-n-d.ai)
 - MIND MCP server, for MCP clients such as Claude Code and Cursor: [@astramindapp/mcp-server](https://www.npmjs.com/package/@astramindapp/mcp-server)
 - AI SDK tool calling: [ai-sdk.dev/docs/ai-sdk-core/tools-and-tool-calling](https://ai-sdk.dev/docs/ai-sdk-core/tools-and-tool-calling)
 
